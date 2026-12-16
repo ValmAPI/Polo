@@ -1,4 +1,7 @@
 local id = game.PlaceId
+local envy = getfenv()
+
+envy.bello = "The Source was meant to be fully open source but it's kept obfuscated because of patching, however we uses a weak obfuscator for this one so you guys can enjoy the src itself"
 
 local games = {
     ["Prison Life"]  = { [155615604]  = "https://raw.githubusercontent.com/ValmAPI/Polo/refs/heads/main/Games/PL.lua" },
